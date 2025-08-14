@@ -1,0 +1,119 @@
+{
+  "Length": {
+    "base_unit": "meter",
+    "conversions": {
+      "meter": 1.0,
+      "kilometer": 1000.0,
+      "centimeter": 0.01,
+      "millimeter": 0.001,
+      "micrometer": 1e-6,
+      "nanometer": 1e-9,
+      "mile": 1609.34,
+      "yard": 0.9144,
+      "foot": 0.3048,
+      "inch": 0.0254,
+      "angstrom": 1e-10
+    }
+  },
+  "Mass": {
+    "base_unit": "kilogram",
+    "conversions": {
+      "kilogram": 1.0,
+      "gram": 0.001,
+      "milligram": 1e-6,
+      "pound": 0.453592,
+      "ounce": 0.0283495,
+      "tonne": 1000.0
+    }
+  },
+  "Time": {
+    "base_unit": "second",
+    "conversions": {
+      "second": 1.0,
+      "millisecond": 0.001,
+      "microsecond": 1e-6,
+      "nanosecond": 1e-9,
+      "minute": 60.0,
+      "hour": 3600.0,
+      "day": 86400.0,
+      "week": 604800.0
+    }
+  },
+  "Temperature": {
+    "base_unit": "kelvin",
+    "conversions": {
+      "kelvin": 1.0,
+      "celsius": 1.0,  
+      "fahrenheit": 1.0 
+    },
+    "notes": "Temperature conversion is additive/subtractive, not multiplicative. This factor is for scaling only. Use specific functions for actual temp conversion."
+  },
+  "Force": {
+    "base_unit": "newton",
+    "conversions": {
+      "newton": 1.0,
+      "kilonewton": 1000.0,
+      "dyne": 1e-5,
+      "pound-force": 4.44822
+    }
+  },
+  "Energy": {
+    "base_unit": "joule",
+    "conversions": {
+      "joule": 1.0,
+      "kilojoule": 1000.0,
+      "calorie": 4.184,
+      "kilocalorie": 4184.0,
+      "electronvolt": 1.60218e-19,
+      "btu": 1055.06
+    }
+  },
+  "Pressure": {
+    "base_unit": "pascal",
+    "conversions": {
+      "pascal": 1.0,
+      "kilopascal": 1000.0,
+      "megapascal": 1e6,
+      "bar": 100000.0,
+      "atm": 101325.0,
+      "psi": 6894.76
+    }
+  },
+  "Volume": {
+    "base_unit": "cubic meter",
+    "conversions": {
+      "cubic meter": 1.0,
+      "cubic centimeter": 1e-6,
+      "liter": 0.001,
+      "milliliter": 1e-6,
+      "gallon": 0.00378541,
+      "cubic foot": 0.0283168
+    }
+  },
+  "Current": {
+    "base_unit": "ampere",
+    "conversions": {
+      "ampere": 1.0,
+      "milliampere": 0.001,
+      "kiloampere": 1000.0
+    }
+  },
+  "Charge": {
+    "base_unit": "coulomb",
+    "conversions": {
+      "coulomb": 1.0,
+      "millicoulomb": 0.001,
+      "microcoulomb": 1e-6,
+      "nanocoulomb": 1e-9
+    }
+  },
+  "MagneticField": {
+    "base_unit": "tesla",
+    "conversions": {
+      "tesla": 1.0,
+      "millitesla": 0.001,
+      "microtesla": 1e-6,
+      "gauss": 1e-4
+    }
+  }
+}
